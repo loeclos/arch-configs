@@ -1,0 +1,8 @@
+{"timestamp":7121058,"category":"bounce.tracking.protection","name":"purge_action","extra":{"glean_timestamp":"1774466636576","bounce_time":"1774460167","success":"true","require_stateful_bounces":"false","is_dry_run":"true","site_host":"mozilla.org"}}
+{"timestamp":7121058,"category":"bounce.tracking.protection","name":"purge_action","extra":{"glean_timestamp":"1774466636576","bounce_time":"1774461087","success":"true","require_stateful_bounces":"false","site_host":"hyprland.org","is_dry_run":"true"}}
+{"timestamp":470714,"category":"glean","name":"restarted","extra":{"glean_timestamp":"1774467311249","glean.startup.date":"2026-03-25T19:35+00:00"},"execution_counter":1}
+{"timestamp":519965,"category":"glean","name":"restarted","extra":{"glean_timestamp":"1774467360500","glean.startup.date":"2026-03-25T19:36+00:00"},"execution_counter":1}
+{"timestamp":143885,"category":"glean","name":"restarted","extra":{"glean.startup.date":"2026-03-25T19:42+00:00","glean_timestamp":"1774467741422"},"execution_counter":1}
+{"timestamp":303466,"category":"glean","name":"restarted","extra":{"glean_timestamp":"1774539113985","glean.startup.date":"2026-03-26T15:31+00:00"},"execution_counter":2}
+{"timestamp":2651905,"category":"glean","name":"restarted","extra":{"glean_timestamp":"1774541462423","glean.startup.date":"2026-03-26T16:11+00:00"},"execution_counter":3}
+{"timestamp":35733,"category":"glean","name":"restarted","extra":{"glean.startup.date":"2026-03-26T21:38+00:00","glean_timestamp":"1774561123444"},"execution_counter":4}
